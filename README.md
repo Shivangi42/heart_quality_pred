@@ -1,5 +1,6 @@
-Heart Disease Prediction
-Project Overview
+### Heart Disease Prediction
+
+### Project Overview:
 This project uses Machine Learning to predict whether a person may
 have heart disease based on health-related input features. It uses a
 Logistic Regression classification model trained on the Heart
@@ -14,7 +15,7 @@ medical diagnostic tool. Its predictions must not be used to make
 medical decisions. Consult a qualified healthcare professional for
 medical advice.
 
-Dataset
+### Dataset
 The notebook loads a CSV file named heart_disease_data.csv.
 - Records: 303
 - Columns: 14
